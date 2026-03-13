@@ -1,0 +1,13 @@
+name,email,studentId,dateOfBirth,course,enrollmentYear
+John Doe,john.doe@student.edu,S2020001,01-01-2000,Computer Science,2020
+Jane Smith,jane.smith@student.edu,S2020002,15-05-1999,Mathematics,2020
+Robert Johnson,robert.j@student.edu,S2020003,23-08-2001,Electrical Engineering,2020
+Emily Davis,emily.d@student.edu,S2020004,10-12-2000,Psychology,2020
+Michael Brown,michael.b@student.edu,S2020005,30-06-1998,Physics,2020
+Sarah Wilson,sarah.w@student.edu,S2020006,18-03-2001,Commerce,2020
+David Martinez,david.m@student.edu,S2020007,25-09-2000,Mechanical Engineering,2020
+Lisa Anderson,lisa.a@student.edu,S2020008,07-11-1999,Chemistry,2020
+James Taylor,james.t@student.edu,S2020009,14-04-2001,Economics,2020
+Jessica Thomas,jessica.t@student.edu,S2020010,21-02-2000,Biology,2020
+Christopher Lee,chris.lee@student.edu,S2020011,05-07-1999,Civil Engineering,2020
+Amanda White,amanda.w@student.edu,S2020012,12-10-2000,Data Science,2020
